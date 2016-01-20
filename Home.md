@@ -98,6 +98,13 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Linkki asiakasprofiiliin 1](asiakas1)
   * [Linkki asiakasprofiiliin 2](asiakas2)
   * [Linkki asiakasprofiiliin 3](asiakas3)
+  * [Linkki asiakasprofiiliin 4](asiakas4)
+  * [Linkki asiakasprofiiliin 5](asiakas5)
+  * [Linkki asiakasprofiiliin 6](asiakas6)
+  * [Linkki asiakasprofiiliin 7](asiakas7)
+  * [Linkki asiakasprofiiliin 8](asiakas8)
+  * [Linkki asiakasprofiiliin 9](asiakas9)
+
 
 
 ## Sidosryhmäkartta (Stakeholder map)

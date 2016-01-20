@@ -27,10 +27,8 @@ Sisällysluettelo ?
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+### Mikä on pet capsule?
+Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kameran avulla.  
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 

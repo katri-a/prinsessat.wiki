@@ -44,7 +44,9 @@ Sisällysluettelo ?
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
+  * Katri 
+  * Juuso
+  * Ella
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
@@ -54,7 +56,7 @@ Sisällysluettelo ?
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
+| Profiiliasiakastapaamiset | 20.1.2016 | 12.2.2017 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
@@ -93,9 +95,9 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+  * [Linkki asiakasprofiiliin 1](asiakas1)
+  * [Linkki asiakasprofiiliin 2](asiakas2)
+  * [Linkki asiakasprofiiliin 3](asiakas3)
 
 
 ## Sidosryhmäkartta (Stakeholder map)

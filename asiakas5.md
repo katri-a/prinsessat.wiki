@@ -17,7 +17,6 @@ Arvo: Sijoittuu arvokeskiöön
 
 Pet Capsule-hoitokotiyrittäjä ?
 
-### Välineet ja vehkeet:
 
 
 [Paluu](home)

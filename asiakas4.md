@@ -20,3 +20,5 @@ Mahdollinen PetCapsule-asiakas
 ### Välineet ja vehkeet:
 
 Vehkeet kunnossa!
+
+[Paluu](home)

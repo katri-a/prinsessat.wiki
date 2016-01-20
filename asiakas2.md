@@ -21,4 +21,4 @@ Mahdollinen PetCapsule-yrittäjä
 Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
 
 
-[Paluu)(home)
+[Paluu](home)

@@ -1,3 +1,6 @@
+### PetCapsulen 'löytäminen'
+Mahdollinen asiakas surffaa netissä sivulla koirat.com jossa hän huomaa sivulla olevan mainoksen PetCapsulesta. Hän klikkaa mainosta ja ohjautuu PetCapsulen nettisivulle. Hän lukee esittelyn PetCapsulesta ja päättä että tarvitsee kyseisen tuotteen. Sivun navigaatiobarista hän klikkaa auki sivun "Hanki PetCapsule" jossa on mahdollista katsoa itseä lähinnä oleva myymälä jossa on PetCapsule myynnissä. Hän voi myös siirtyä verkkokauppaan. 
+
 ###  Asennus
 Asiakas ostaa tai ottaa testattavaksi Pet Capsule-häkin. Hän tuo häkin kotiin, avaa paketin ja löytää sisältä käyttöohjeet (jotka ovat paperi muodossa, ei-teknisiä henkilöitä ajatellen), dvd-ohjevideo, piuhat ja tietenkin itse häkki. Tässä vaiheessa häkin omistaja toimii käyttöohjeiden mukaisesti. Hän kytkee häkin virtaan ja avaa näytön, josta ensimmäiseksi kysytään mihin verkkoon halutaan liittyä. 
 Häkissä usb-portteja, näyttö ja näytön suoja, kamera   

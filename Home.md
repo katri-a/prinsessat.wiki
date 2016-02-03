@@ -40,7 +40,7 @@ PetCapsulen tarkoitus on auttaa ihmisiä lemmikkiensä kanssa. Ihmiset voivat Pe
 Marko Rintamäki aka Narsuman
 
 ### Toimittaja
-
+Prinsessat
   * Katri 
   * Juuso
   * Ella

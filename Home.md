@@ -52,10 +52,10 @@ Marko Rintamäki
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 20.1.2016 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Profiiliasiakastapaamiset | 20.1.2016 | 27.4.2016 |  | P3 |
+| Sidosryhmä tapaaminen |  | |  | P4 |
+| Esi-katselmointi | 30.3.2016 | |  | P1 |
+| Vaatimusmäärittely luovutetaan |  | 27.3.2016 |  | P1 |
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 

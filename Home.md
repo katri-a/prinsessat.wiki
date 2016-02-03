@@ -169,7 +169,7 @@ ohjelmiston osa-alueita/lohkoja?
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/053d64b8-e6ae-46a7-946e-b4052c53332b/image.png)
 
 ### Käyttötapaus 2
-
+![käyttötapaus 2](https://www.lucidchart.com/publicSegments/view/c46e5798-bb0d-41e3-9ade-ea7f8209f4f9/image.png)
    * [Uudelleen kirjautuminen palveluun](Uudelleen kirjautuminen palveluun)
 
 ### Käyttötapaus 3
@@ -326,4 +326,3 @@ Toiminnallisuudet ja toteuttamisjärjestys
 # Lähteitä
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-

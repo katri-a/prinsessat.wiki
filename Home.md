@@ -180,6 +180,7 @@ ohjelmiston osa-alueita/lohkoja?
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
+   *[PetCapsule puhelu] (PetCapsule puhelu)
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..

@@ -195,9 +195,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-[käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png)
 ### Käyttötapaus
-   * [Asennus] (Asennus)
+  ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
+* [Asennus] (Asennus)
 
 ### Käyttötapaus 1
 

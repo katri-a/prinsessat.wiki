@@ -159,24 +159,24 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-### Käyttötapaus
+### Käyttötapaus 1
   ![asennus](https://www.lucidchart.com/publicSegments/view/a475f4a9-7c19-4d1b-9b2c-0e3440ff1dbe/image.png)
 * [Asennus] (Asennus)
 
-### Käyttötapaus 1
+### Käyttötapaus 2
 
    * [Rekisteröityminen, käyttäjätunnus ja salasana](käyttäjätunnus ja salasana)
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/053d64b8-e6ae-46a7-946e-b4052c53332b/image.png)
 
-### Käyttötapaus 2
+### Käyttötapaus 3
 ![käyttötapaus 2](https://www.lucidchart.com/publicSegments/view/c46e5798-bb0d-41e3-9ade-ea7f8209f4f9/image.png)
    * [Uudelleen kirjautuminen palveluun](Uudelleen kirjautuminen palveluun)
 
-### Käyttötapaus 3
+### Käyttötapaus 4
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
    *[Sovellushallinta](Sovellushallinta)
 
-### Käyttötapaus 4
+### Käyttötapaus 5
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 

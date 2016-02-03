@@ -37,7 +37,7 @@ PetCapsulen tarkoitus on auttaa ihmisiä lemmikkiensä kanssa. Ihmiset voivat Pe
 
 ### Tilaaja
 
-Marko Rintamäki
+Marko Rintamäki aka Narsuman
 
 ### Toimittaja
 

@@ -96,7 +96,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-![blueprint 2](https://www.lucidchart.com/publicSegments/view/924751ad-919d-4543-8fd6-86d3a175969e/image.png)
+![blueprint](https://www.lucidchart.com/publicSegments/view/4ceaa385-697b-4318-ac72-375e782ce11a/image.png)
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
 ![blueprint](https://www.lucidchart.com/publicSegments/view/a2f05440-1813-4f56-b4b4-138f91a6d743/image.png)

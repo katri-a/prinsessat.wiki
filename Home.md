@@ -33,7 +33,7 @@ Marko Rintamäki aka Narsuman
 ### Toimittaja
 Prinsessat
   * Katri 
-  * Juuso
+  * # Juuso
   * Ella
 
 ### Aikataulu
@@ -165,9 +165,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 5
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [PetCapsule puhelu] (PetCapsule puhelu)
 
-   *[PetCapsule puhelu] (PetCapsule puhelu)
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..

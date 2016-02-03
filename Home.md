@@ -57,10 +57,8 @@ Prinsessat
 | Esi-katselmointi | 30.3.2016 | |  | P1 |
 | Vaatimusmäärittely luovutetaan |  | 27.3.2016 |  | P1 |
 
+
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
-
-
-### Sidosryhmät (Stakeholders)
 
 ## Asiakasprofiilit (Customer Profiles)
 
@@ -80,14 +78,6 @@ Prinsessat
 ## Sidosryhmäkartta (Stakeholder map)
 
 ![](https://www.lucidchart.com/publicSegments/view/f7cf3f39-19cc-4026-b396-53434e97afbd/image.png)
-
-## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-
 
 
 ## Palvelun osa-aluejako (Service Domain areas)

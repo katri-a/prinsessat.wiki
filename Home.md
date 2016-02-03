@@ -33,7 +33,7 @@ Marko Rintamäki aka Narsuman
 ### Toimittaja
 Prinsessat
   * Katri 
-  * # Juuso
+  * Juuso
   * Ella
 
 ### Aikataulu

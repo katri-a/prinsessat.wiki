@@ -1,11 +1,4 @@
-# Dokumentista
-
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
-
-
-
+# Pet Capsule
 ## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero 1.0
@@ -16,9 +9,10 @@ Julkinen
 
 ### Oikeudet
 
-Katri
-Juuso
-Ella
+* Ella
+* Katri
+* Juuso
+
 
 
 ## Sisältö
@@ -29,7 +23,7 @@ Sisällysluettelo kirjataan kun dokumentissa on sisältöä?
 ## Johdatus
 
 ### Mikä on pet capsule?
-Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kameran avulla.  
+Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kameran avulla. Häkkiin voidaan ottaa yhteyttä puhelimeen,tablettiin, tietokoneeseen tai telkkariin ladattavan sovelluksen avulla.   
 
 ### Lyhyt tuote/palvelukuvaus
 

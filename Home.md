@@ -6,13 +6,13 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1.0
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
@@ -45,7 +45,6 @@ Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kamer
   * Katri 
   * Juuso
   * Ella
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
 
@@ -115,7 +114,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
+Linkki asiakaspolkuun (Käyttötapauskuvaus)
 
 
 ## Palvelun osa-aluejako (Service Domain areas)

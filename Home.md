@@ -170,7 +170,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Tärkeimmät käyttötapaukset kuvana
 
 ### Käyttötapaus
-  
+  ![asennus](https://www.lucidchart.com/publicSegments/view/a475f4a9-7c19-4d1b-9b2c-0e3440ff1dbe/image.png)
 * [Asennus] (Asennus)
 
 ### Käyttötapaus 1

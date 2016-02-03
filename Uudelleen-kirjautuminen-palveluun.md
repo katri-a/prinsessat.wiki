@@ -1,0 +1,3 @@
+### Uudelleen kirjautuminen palveluun
+
+PetCapsulen käyttäjä on jo hankkinut tilin ja haluaa nyt seurata mitä mirri kotona tekee. Hän avaa puhelimensa appin, jonka on asentanut aiemmin ja hänellä on jo käyttäjä ja salasana. Appi avautuu ja henkilö kirjoittaa oman käyttäjätunnuksensa ja salasanansa niille varattuihin kenttiin. Jos käyttäjä on unohtanut käyttäjätunnuksensa tai salasanansa hän painaa "Unohditko käyttäjätunnuksen tai salasanan?" joka ohjaa sivulle josta lähetetään käyttäjätunnus ja uusi salasana käyttäjän sähköpostiin jonka hän syöttää tälle sivulle. Sähköposti on jo kerrottu järjestelmään rekisteröityessä PetCapsulen käyttäjäksi.

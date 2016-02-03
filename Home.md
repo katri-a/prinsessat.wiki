@@ -9,10 +9,7 @@ Julkinen
 
 ### Oikeudet
 
-* Ella
-* Katri
-* Juuso
-
+PetCapsule Oy
 
 
 ## Sisältö
@@ -78,10 +75,9 @@ Prinsessat
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
+  * Työpöytäversio 
+  * Mobiiliversio 
   * Kenttäversio  
 
 ohjelmiston osa-alueita/lohkoja?
@@ -92,9 +88,6 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi ?
   * Laskutus ?
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 

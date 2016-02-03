@@ -210,7 +210,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 3
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
-   *sovellushallinta
+   *[Sovellushallinta](Sovellushallinta)
 
 ### Käyttötapaus 4
 

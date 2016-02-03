@@ -114,7 +114,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
-Linkki asiakaspolkuun (Käyttötapauskuvaus)
+
 
 
 ## Palvelun osa-aluejako (Service Domain areas)

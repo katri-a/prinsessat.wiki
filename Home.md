@@ -196,7 +196,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Tärkeimmät käyttötapaukset kuvana
 
 ### Käyttötapaus
-  ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
+  
 * [Asennus] (Asennus)
 
 ### Käyttötapaus 1
@@ -209,8 +209,8 @@ ohjelmiston osa-alueita/lohkoja?
    * [Uudelleen kirjautuminen palveluun](Uudelleen kirjautuminen palveluun)
 
 ### Käyttötapaus 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
+   *sovellushallinta
 
 ### Käyttötapaus 4
 

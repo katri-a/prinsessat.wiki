@@ -16,13 +16,14 @@ Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
-
+Katri
+Juuso
+Ella
 
 
 ## Sisältö
 
-Sisällysluettelo ?
+Sisällysluettelo kirjataan kun dokumentissa on sisältöä?
 
 
 ## Johdatus
@@ -30,15 +31,13 @@ Sisällysluettelo ?
 ### Mikä on pet capsule?
 Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kameran avulla.  
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Lyhyt tuote/palvelukuvaus
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+PetCapsulen tarkoitus on auttaa ihmisiä lemmikkiensä kanssa. Ihmiset voivat PetCapsulen avulla seurata lemmikkiään silloin kun he eivät ole kotona. PetCapsule luo turvaa omistajalle ja tuo lemmikin osaksi koko päivää.
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+Marko Rintamäki
 
 ### Toimittaja
 

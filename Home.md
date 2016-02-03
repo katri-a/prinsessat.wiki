@@ -99,8 +99,7 @@ ohjelmiston osa-alueita/lohkoja?
 ![blueprint 2](https://www.lucidchart.com/publicSegments/view/924751ad-919d-4543-8fd6-86d3a175969e/image.png)
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+![blueprint](https://www.lucidchart.com/publicSegments/view/a2f05440-1813-4f56-b4b4-138f91a6d743/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)

@@ -33,7 +33,7 @@ Marko Rintamäki aka Narsuman
 ### Toimittaja
 Prinsessat
   * Katri 
-  * # Juuso
+  * Juuso
   * Ella
 
 ### Aikataulu
@@ -89,7 +89,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Laskutus ?
 
 
-### Asiakaspolku käytöönotto [[asiakasprofiili](https://github.com/katri-a/prinsessat/wiki/asiakas4)] näkökulmasta
+### Asiakaspolku käytöönotto [asiakasprofiili nelosen](https://github.com/katri-a/prinsessat/wiki/asiakas4) näkökulmasta
 
 ![blueprint](https://www.lucidchart.com/publicSegments/view/358bf3af-b6ed-4b83-ae1e-63cc94b50fff/image.png)
 

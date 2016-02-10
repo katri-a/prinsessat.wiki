@@ -104,16 +104,29 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+ * Videopuhelu
+ * Wifi
+ * Sulkeutuva häkki
+ * Näyttö
+ * Kamera
+ * Mikrofoni
+ * Kauitin
+ * Mute-toiminto
+ * Makupala-automaatti
+ * Kellokutsu
+ * Sovellus puhelimeen ja tietokoneelle
+ * Asiakaspalvelu
+ * Häkki kokoontaitettava (sen voi sujauttaa vaikka sängyn alle!)
+ * Juoma/ruokakuppi
 
-### Ominaisuus 1
+### Ominaisuus - Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avulla soittaa videopuhelun PetCapsule häkkiin. Häkissä on näyttö josta lemmikki näkee soittajan. Häkissä on kamera, josta käyttäjä näkee lemmikkinsä. 
+  
+  * Ominaisuuteen liittyvät vaatimukset:
+      **  Puhelin/tietokone, netti, kamera  
+  * Testauksessa huomioitavaa:
+      ** Kuvalaatu
 
 ### Ominaisuus 2
 

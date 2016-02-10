@@ -124,29 +124,31 @@ ohjelmiston osa-alueita/lohkoja?
   * PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avulla soittaa videopuhelun PetCapsule häkkiin. Häkissä on näyttö josta lemmikki näkee soittajan. Häkissä on kamera, josta käyttäjä näkee lemmikkinsä. 
   
   * Ominaisuuteen liittyvät vaatimukset:
-      **  Puhelin/tietokone, netti, kamera  
+    - Puhelin/tietokone, netti, kamera  
   * Testauksessa huomioitavaa:
-      ** Kuvalaatu
+    - Kuvalaatu
 
-### Ominaisuus 2
+### Ominaisuus - Wifi
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Häkissä on wifi-yhteys
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Wifi talossa ja vastaanotin häkissä
+  * Testauksessa huomioitavaa:
+    - Toimiiko vastaanotin ja millaisella yhteydellä
 
-### Ominaisuus 3
+### Ominaisuus - Sulkeutuva häkki
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Häkissä on portti, jonka voi sovelluksen kautta sulkea. 
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Häkissä oleva portti 
+  * Testauksessa huomioitavaa:
+    - Portin sulkeutumisnopeus, sekä jos välissä jotain portti aukeaa.
 
-### Ominaisuus 4
+### Ominaisuus - Näyttö
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Häkissä on näyttö, josta lemmikki näkee soittajan. 
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Näytön koko
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa

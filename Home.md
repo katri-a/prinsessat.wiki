@@ -184,7 +184,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Ominaisuuteen liittyvät vaatimukset:
     - Asiakaspalvelijoita jotka tuntevat PetCapsulen, ja osaavat auttaa ongelmatilanteissa
   * Testauksessa huomioitavaa:
-    - 
+
 ### Ominaisuus - Makupala-automaatti
 
   * Automaatti, joka jakaa lemmikille makupaloja omistajan halutessa.
@@ -208,6 +208,15 @@ ohjelmiston osa-alueita/lohkoja?
     - Ei ole bugeja
     - Kaikki on helposti löydettävissä
 
+### Ominaisuus - Juoma/ruokakuppi
+
+  * Kuppi, joka tulee häkistä ja siihen voi laittaa ruokaa tai juomaa.
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Kääntyvä kuppi
+    - Mihin se on sijoitettu
+  * Testauksessa huomioitavaa:
+    - Mekanismi toimii
+    - Kääntymisen vauhti
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana

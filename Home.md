@@ -149,9 +149,42 @@ ohjelmiston osa-alueita/lohkoja?
   * Häkissä on näyttö, josta lemmikki näkee soittajan. 
   * Ominaisuuteen liittyvät vaatimukset:
     - Näytön koko
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Testauksessa huomioitavaa:
+    - Kuvanlaatu
+
+### Ominaisuus - Kaiutin
+
+  * Häkissä on kaiutin josta lemmikki kuulee soittajan äänen.
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Kaiuttimen äänenvoimakkuuden säädin
+  * Testauksessa huomioitavaa:
+    - Äänenvoimakkuus
+    - Äänenlaatu
+
+### Ominaisuus - Mute-toiminto
+ 
+  * Häkissä on mikrofoni josta omistaja voi halutessaan kuunnella lemmikkiään, mutta halutessaan sen voi hiljentää mute-näppäimellä. Omistaja voi myös hiljentää oman äänensä sovelluksen kautta niin että lemmikki näkee vain kuvan, mutta ei kuule ääntä. 
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Sovelluksessa täytyy näkyä molemmat mute-toiminnot sekä omalle että häkissä olevalle mikrofonille.
+  * Testauksessa huomioitavaa:
+    - 
+
+### Ominaisuus - Kellokutsu
+ 
+  * Lisäosana sovellukseen voi ladata kellokutsun, jota painamalla häkissä olevasta kauittimesta kuuluu kutsu, joka kutsuu lemmikin häkkiin. 
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Erilaisia ääniä
+  * Testauksessa huomioitavaa:
+    - Millaiset äänet on helpoin opettaa eri eläimille
+    - Kutsun äänenvoimakkuuden säätely
+
+### Ominaisuus - Asiakaspalvelu
+  
+  * Tarvittaessa asiakas voi helposti sovelluksen kautta olla yhteydessä PetCapsulen asiakaspalveluun tai jos sovelluksen kanssa on ongelmia hän voi soittaa tai olla sähköpostiyhteydessä asiakaspalveluun. Palvelu on ilmainen.
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Asiakaspalvelijoita jotka tuntevat PetCapsulen, ja osaavat auttaa ongelmatilanteissa
+  * Testauksessa huomioitavaa:
+    - 
 
 ## Käyttötapaukset
 

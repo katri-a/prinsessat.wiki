@@ -185,6 +185,28 @@ ohjelmiston osa-alueita/lohkoja?
     - Asiakaspalvelijoita jotka tuntevat PetCapsulen, ja osaavat auttaa ongelmatilanteissa
   * Testauksessa huomioitavaa:
     - 
+### Ominaisuus - Makupala-automaatti
+
+  * Automaatti, joka jakaa lemmikille makupaloja omistajan halutessa.
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Automaatin koko
+    - Automaatin ohjelmiston tekeminen
+    - Automaatin sijoittaminen laatikkoon
+  * Testauksessa huomioitavaa:
+    - Automaatin toiminta
+    - Onko ohjelmassa bugeja
+
+### Ominausuus - Sovellus puhelimeen tai tietokoneelle
+
+  * Sovellus, jonka kautta häkkiä ohjaillaan.
+  * Ominaisuuteen liittyvät vaatimukset:
+    - Sovelluksen ulkonäkö
+    - Alisovellusten sijoittelu
+    - Käyttäjäystävällinen toiminta
+  * Testauksessa huomioitavaa:
+    - Kaikki toimii kuten pitää
+    - Ei ole bugeja
+    - Kaikki on helposti löydettävissä
 
 ## Käyttötapaukset
 

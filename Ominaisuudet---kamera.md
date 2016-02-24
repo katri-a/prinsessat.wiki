@@ -11,4 +11,3 @@ Kamera on häkissä jotta omistaja näkee häkkiin halutessaan. Kameran voi kytk
    * Kuinka kamera kääntyy
    * Mihin sijoitetaan häkissä jotta näkyy mahdollisimman laaja alue
  
-![](https://openclipart.org/download/178024/CCTV-Dome.svg)

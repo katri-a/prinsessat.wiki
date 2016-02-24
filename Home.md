@@ -116,7 +116,7 @@ ohjelmiston osa-alueita/lohkoja?
  * [Kellokutsu](Ominaisuudet - Kellokutsu)
  * [Sovellus puhelimeen ja tietokoneelle](Ominaisuudet -Sovellus puhelimeen ja tietokoneelle)
  * [Asiakaspalvelu](Ominaisuudet - Asiakaspalvelu)
- * [Häkki, kokoontaitettava](Ominaisuudet Häkki, kokoontaitettava)
+ * [Häkki, kokoontaitettava](Ominaisuudet - Häkki, kokoontaitettava)
  * [Juoma/ruokakuppi](Ominaisuudet - Juoma ruokakuppi)
 
 

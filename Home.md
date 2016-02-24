@@ -73,21 +73,6 @@ Prinsessat
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-
-  * Työpöytäversio 
-  * Mobiiliversio 
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
-
 
 ### Asiakaspolku käytöönotto [asiakasprofiili nelosen](https://github.com/katri-a/prinsessat/wiki/asiakas4) näkökulmasta
 

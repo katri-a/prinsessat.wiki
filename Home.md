@@ -105,28 +105,20 @@ ohjelmiston osa-alueita/lohkoja?
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
  * [Videopuhelu](Ominaisuudet - videopuhelu)
- * Wifi
- * Sulkeutuva häkki
- * Näyttö
- * Kamera
- * Mikrofoni
- * Kauitin
- * Mute-toiminto
- * Makupala-automaatti
- * Kellokutsu
- * Sovellus puhelimeen ja tietokoneelle
- * Asiakaspalvelu
- * Häkki kokoontaitettava (sen voi sujauttaa vaikka sängyn alle!)
- * Juoma/ruokakuppi
+ * [Wifi](Ominaisuudet - Wifi)
+ * [Sulkeutuva häkki](Ominaisuudet - Sulkeutuva häkki)
+ * [Näyttö](Ominaisuudet - Näyttö)
+ * [Kamera](Ominaisuudet - kamera)
+ * [Mikrofoni](Ominaisuudet - Mikrofoni)
+ * [Kauitin](Ominaisuudet - Kaiutin)
+ * [Mute-toiminto](Ominaisuudet - Mute-toiminto)
+ * [Makupala-automaatti](Ominaisuudet - Makupala-automaatti)
+ * [Kellokutsu](Ominaisuudet - Kellokutsu)
+ * [Sovellus puhelimeen ja tietokoneelle](Ominaisuudet -Sovellus puhelimeen ja tietokoneelle)
+ * [Asiakaspalvelu](Ominaisuudet - Asiakaspalvelu)
+ * [Häkki kokoontaitettava](Ominaisuudet - Häkki kokoontaitettava)
+ * [Juoma/ruokakuppi](Ominaisuudet - Juoma/ruokakuppi)
 
-
-### Ominaisuus - Wifi
-
-  * Häkissä on wifi-yhteys
-  * Ominaisuuteen liittyvät vaatimukset:
-    - Wifi talossa ja vastaanotin häkissä
-  * Testauksessa huomioitavaa:
-    - Toimiiko vastaanotin ja millaisella yhteydellä
 
 ### Ominaisuus - Sulkeutuva häkki
 

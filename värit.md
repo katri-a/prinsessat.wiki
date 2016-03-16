@@ -6,3 +6,4 @@
 #4FD5FF turkoosi
 #9BDEFF vaalean sininen
 #FFD182 keltainen
+#FF9966 oranssi

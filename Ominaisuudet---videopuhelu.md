@@ -2,6 +2,9 @@
 
   * PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avulla soittaa videopuhelun PetCapsule häkkiin. Häkissä on näyttö josta lemmikki näkee soittajan. Häkissä on kamera, josta käyttäjä näkee lemmikkinsä. 
   
+
+
+
   * Käyttäjätarina (User Story)
     * Käyttäjänä haluan nähdä videopuhelun asetukset, aika,valintanäppäimet, koko puhelun ajan.
     * Käyttäjänä haluan että kukaan muu ei voi seurata videopuheluani
@@ -9,5 +12,6 @@
     - Puhelin/tietokone, netti, kamera  
   * Testauksessa huomioitavaa:
     - Kuvalaatu
+
 
 [Linkki takaisin](home)

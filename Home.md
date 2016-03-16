@@ -90,7 +90,7 @@ Prinsessat
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
 
-![login](https://raw.githubusercontent.com/katri-a/Kuvat/master/login.PNG) ![start](https://raw.githubusercontent.com/katri-a/Kuvat/master/start.PNG)
+![login](https://raw.githubusercontent.com/katri-a/Kuvat/master/login.PNG) ![start](https://raw.githubusercontent.com/katri-a/Kuvat/master/kuva1.PNG)
 
  * [Videopuhelu](Ominaisuudet - videopuhelu)
  * [Wifi](Ominaisuudet - Wifi)

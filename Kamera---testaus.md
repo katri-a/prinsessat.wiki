@@ -1,28 +1,24 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Katri
+  * Testitapauksen hyväksyjä: 
+  * Luontipvm : 23.3.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+versio 1.0 23.3.2016 Testaus
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Kameran tulee toimia myös huonolla internet yhteydellä. Kameraa voi kääntää 160 astetta ja sen pystyy tekemään PetCapsule sovelluksella ja vain kirjautuneena. Testataan kuinka ulkopuolinen voi kaapata kuvan.
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkistetaan että kamera toimii, eikä kuva mene poikki huonollakaan yhteydellä. Kameraa pystyy kääntämään sovelluksen avulla. Kamera sammuu kun sen sulkee eikä ulkopuolinen voi kaapata kuvaa ja korjataan löydetyt heikkoudet.
 
 ### Linkit
-
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+   
+  * Ominaisuus: [Kamera](https://github.com/katri-a/prinsessat/wiki/Ominaisuudet---kamera)
 
 ### Alkutilanne (Pre-state): 
 

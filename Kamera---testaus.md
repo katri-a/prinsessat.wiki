@@ -22,29 +22,29 @@ Tarkistetaan että kamera toimii, eikä kuva mene poikki huonollakaan yhteydell�
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Sovellus asennettu puhelimeen, tablettiin tms., luotu käyttäjätunnus ja kirjauduttu sisään. Häkki on yhdistetty verkkoon. 
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+Toista seuraavat testiaskeleet yhteyksillä hyvä, huonompi, huonoin
+ 1. Kokeile eri nettiyhteydellä.
+ 2. Tee havainnot, onko kuvan laatu eri tai katkeileeko yhteys.
+ 3. Sulje kamera.
+
+ 1. Hakkeroida kamera
+ 2. Tee havainnot tietoturvariskeistä
+
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Käytä tarpeeksi monta eri verkonnopeutta
+ * *Huomioi:* Heikkeneekö tai katkeileeko kuva
+ * *Huomioi:* Kääntyykö kamera ja millä nopeudella
+ * *Huomioi:* Millaisia titetoturvariskejä
 
-### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+Kameran kääntymisnopeutta täytyy parantaa.

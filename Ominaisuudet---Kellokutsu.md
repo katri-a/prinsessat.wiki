@@ -7,4 +7,8 @@
     - Millaiset äänet on helpoin opettaa eri eläimille
     - Kutsun äänenvoimakkuuden säätely
 
+![](https://raw.githubusercontent.com/katri-a/Kuvat/master/kuva1.PNG)
+![](https://raw.githubusercontent.com/katri-a/Kuvat/master/kuva2.PNG)
+![](https://raw.githubusercontent.com/katri-a/Kuvat/master/kuva3.PNG)
+
 [Takaisin](home)

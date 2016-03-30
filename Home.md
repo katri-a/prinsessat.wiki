@@ -161,6 +161,7 @@ Tunnistetaan palveluun liittyviä riskejä..
    * Sovellusta ei voi päivittää kaikille laitteille
    * Miten verkkoyhteys vaikuttaa sovelluksen toimintaan
  
+
    * Häkin porttiin tulee häiriö ja lemmikki pääsee karkuun
    * Häkki on asennettu väärin ja se romahtaa lemmikin päälle
    * Virtajohto menee rikki ja antaa sähköiskun
@@ -171,21 +172,21 @@ Tunnistetaan palveluun liittyviä riskejä..
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+| Vaatimus ID | Kuvaus | Tyyppi |
+|:-----:|:-----:|:-----:|
+|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | 
+|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |
+|YVA0003| Palvelun täytyy toimia Windows XP:ssa | toteutus |
+|YVA0004| Palvelun täytyy toimia iPhonessa | toteutus |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+| Vaatimus ID | Kuvaus | Tyyppi | 
+|:-----:|:-----:|:-----:|
+|VAT0001| Häkin tulee sulkeutua asiakkaan niin halutessa | Toiminnallinen | [Sulkeutuva häkki](Ominaisuudet - Sulkeutuva häkki)
+|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnallinen | 
+|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnallinen |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
 

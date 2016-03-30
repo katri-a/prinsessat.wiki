@@ -134,6 +134,24 @@ Prinsessat
 
    * [PetCapsule puhelu] (PetCapsule puhelu)
 
+## Testitapaukset
+
+### Testitapaus 1
+
+[Sulkeutuva häkki](https://github.com/katri-a/prinsessat/wiki/Testaus---Sulkeutuva-h%C3%A4kki)
+
+### Testitapaus 2
+
+[Kellokutsu](https://github.com/katri-a/prinsessat/wiki/Testaus---Kellokutsu)
+
+### Testitapaus 3
+
+[Kamera](https://github.com/katri-a/prinsessat/wiki/Testaus-Kamera)
+
+### Testitapaus 4
+
+[Videopuhelu](https://github.com/katri-a/prinsessat/wiki/Testaus-Videopuhelu)
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..

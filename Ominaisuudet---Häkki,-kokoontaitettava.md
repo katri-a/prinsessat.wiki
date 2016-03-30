@@ -1,14 +1,3 @@
-### Ominaisuus - Häkki, kokoontaitettava
-
-  * Häkki on kokoontaitettava, jotta se on helpompi laittaa pois silloin kun se ei ole käytössä.
-  * Ominaisuuteen liittyvät vaatimukset:
-    - Materiaali
-    - Kestävyys
-  * Testauksessa huomioitavaa:
-    - Kokoamishelppous ja purkaminen
-
-[Takaisin](home)
-
 # Ominaisuus - Häkki, kokoontaitettava
 
 * Ominaisuuden vastuuhenkilö: Juuso Tajakka
@@ -31,7 +20,7 @@ Häkki on kokoontaitettava, jotta se on helpompi laittaa pois silloin kun se ei 
 * Häkki kestää koluamista
 * Materiaali on sopivaa ja hyvää
 
-
+[Takaisin](home)
 
 
 

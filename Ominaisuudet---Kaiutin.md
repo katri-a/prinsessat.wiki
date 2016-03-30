@@ -1,10 +1,3 @@
-
-  * Ominaisuuteen liittyvät vaatimukset:
-    - Kaiuttimen äänenvoimakkuuden säädin
-  * Testauksessa huomioitavaa:
-    - Äänenvoimakkuus
-    - Äänenlaatu
-
 # Ominaisuus Kaiutin
 
 * Ominaisuuden vastuuhenkilö: Katri
@@ -14,14 +7,10 @@
 
 Häkissä on kaiutin, josta lemmikki kuulee soittajan äänen. 
 
-### Käyttötapaukset (Use Cases)
-
-
-
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-
+Käyttäjä haluaa soittaa kissalleen. Hän avaa sovelluksen ja kirjautuu sisään. Hän valitsee soiton videopuhelun ja soittaa kissalleen. Yhteys aukeaa ja puhelimessa tai muussa laitteessa jolla hän soittaa näkyy valinta jolla hän voi hiljentää oman äänensä lemmikin häkissä olevasta kaiuttimesta. 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
@@ -32,22 +21,11 @@ Häkissä on kaiutin, josta lemmikki kuulee soittajan äänen.
 
 * Ääni tulee kuulua selkesti 
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Status/Aikataulu/Roadmap
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+* Äänenvoimakkuus
+* Äänenlaatu
 
 
 [Takaisin](home)

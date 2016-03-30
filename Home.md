@@ -182,10 +182,10 @@ Tunnistetaan palveluun liittyviä riskejä..
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Ominaisuus |
-|:-----:|:-----:|:-----:|
+|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Häkin tulee sulkeutua asiakkaan niin halutessa | Toiminnallinen | [Sulkeutuva häkki](Ominaisuudet - Sulkeutuva häkki) |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnallinen | 
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnallinen |
+|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnallinen | |
+|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnallinen | |
 
 
 

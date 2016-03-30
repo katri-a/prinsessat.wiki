@@ -30,10 +30,6 @@ Toista seuraavat testiaskeleet yhteyksillä hyvä, huonompi, huonoin
  2. Tee havainnot, onko kuvan laatu eri tai katkeileeko yhteys, pystyykö sovellusta käyttämään puhelun aikana.
  3. Sulje kamera.
 
- 1. Hakkeroida kamera
- 2. Tee havainnot tietoturvariskeistä
-
-
 ### Huomioitava testin aikana
 
 esim

@@ -10,5 +10,6 @@ Kamera on häkissä jotta omistaja näkee häkkiin halutessaan. Kameran voi kytk
    * Miten kuva toimii huonommalla nettiyhteydellä
    * Kuinka kamera kääntyy
    * Mihin sijoitetaan häkissä jotta näkyy mahdollisimman laaja alue
+   * [Testi](https://github.com/katri-a/prinsessat/wiki/Testaus-Kamera)
  
 [Takasin](home)

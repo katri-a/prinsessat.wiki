@@ -14,7 +14,8 @@ Testataan, että kamera ja sovellus toimivat.
 
 ### Testin tavoite
 
-Tarkistetaan että kamera toimii ja sitä pystyy kääntämään halutusti.
+Tarkistetaan että kamera toimii huoonollakin yhteydellä. 
+
 ### Linkit
    
   * Ominaisuus: [Videopuhelu](https://github.com/katri-a/prinsessat/wiki/Ominaisuudet---videopuhelu)
@@ -34,7 +35,6 @@ Toista seuraavat testiaskeleet yhteyksillä hyvä, huonompi, huonoin
 
 esim
  * *Huomioi:* Heikkeneekö tai katkeileeko kuva
- * *Huomioi:* Kääntyykö kamera ja millä nopeudella
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):

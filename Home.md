@@ -154,17 +154,18 @@ Prinsessat
 
 ## Riskit  (Risks)
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+Tunnistetaan palveluun liittyviä riskejä..
+   * Hakkerit
+   * Sovellus ei toimi kaikissa laitteissa
+   * Päivitykset laitteissa sekoittavat sovelluksen
+   * Sovellusta ei voi päivittää kaikille laitteille
+   * Miten verkkoyhteys vaikuttaa sovelluksen toimintaan
+ 
+   * Häkin porttiin tulee häiriö ja lemmikki pääsee karkuun
+   * Häkki on asennettu väärin ja se romahtaa lemmikin päälle
+   * Virtajohto menee rikki ja antaa sähköiskun
 
-| Vaatimus ID | Kuvaus | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | P1 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | P3 |
-|RISK004| Hakkerit | P3 |
 
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ## Yleiset vaatimukset (Functional Requirements)
 

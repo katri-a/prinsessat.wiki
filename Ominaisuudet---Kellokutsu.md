@@ -6,6 +6,7 @@
   * Testauksessa huomioitavaa:
     - Millaiset äänet on helpoin opettaa eri eläimille
     - Kutsun äänenvoimakkuuden säätely
+  * [Testi](https://github.com/katri-a/prinsessat/wiki/Testaus---Kellokutsu/_edit)
 
 ![](https://raw.githubusercontent.com/katri-a/Kuvat/master/kuva1.PNG)
 ![](https://raw.githubusercontent.com/katri-a/Kuvat/master/kuva2.PNG)

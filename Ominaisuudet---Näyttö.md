@@ -1,9 +1,21 @@
-### Ominaisuus - Näyttö
+# Ominaisuus Näyttö
 
-  * Häkissä on näyttö, josta lemmikki näkee soittajan. 
-  * Ominaisuuteen liittyvät vaatimukset:
-    - Näytön koko
-  * Testauksessa huomioitavaa:
-    - Kuvanlaatu
+* Ominaisuuden vastuuhenkilö: Juuso Tajakka
+
+### Kuvaus
+
+Häkissä on näyttö upotettuna takaseinälle, mistä häkissä oleva eläin näkee soittajan.
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Eläimen pitää nähdä soittaja
+* Näyttö menee päälle soitettaessa videopuhelu
+* Näytön voi myös sulkea
+
+### Testauksessa huomioitavaa:
+
+* Kuvanlaatu
+* Käynnistyykö näyttö haluattaessa
+* Kuvanlaatu huonolla nettiyhteydellä
 
 [Takaisin](home)

@@ -12,6 +12,7 @@
     - Puhelin/tietokone, netti, kamera  
   * Testauksessa huomioitavaa:
     - Kuvalaatu
+  * [Testi](https://github.com/katri-a/prinsessat/wiki/Testaus-Videopuhelu)
 
 
 [Linkki takaisin](home)

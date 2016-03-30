@@ -1,13 +1,32 @@
 ### Ominausuus - Sovellus puhelimeen tai tietokoneelle
 
-  * Sovellus, jonka kautta häkkiä ohjaillaan.
-  * Ominaisuuteen liittyvät vaatimukset:
-    - Sovelluksen ulkonäkö
-    - Alisovellusten sijoittelu
-    - Käyttäjäystävällinen toiminta
-  * Testauksessa huomioitavaa:
+* Ominaisuuden vastuuhenkilö: Katri
+
+### Kuvaus
+
+Sovellus, jonka voi ladata puhelimeen tai tietokoneelle. Sovelluksen avulla käyttäjä voi olla yhteydessä lemmikiinsä, koska haluaa ja ohjailla häkin ominaisuuksia, kuten makupala-automaattia tai kameraa. 
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Ei bugeja
+* Tulee olla käyttäjäystävällinen
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Sovelluksen ulkonäkö tulee olla hieno ja selkeä
+
+
+### Testauksessa huomioitavaa:
+
+*Testauksessa huomioitavaa:
     - Kaikki toimii kuten pitää
     - Ei ole bugeja
     - Kaikki on helposti löydettävissä
 
+
 [Takaisin](home)
+
+
+
+

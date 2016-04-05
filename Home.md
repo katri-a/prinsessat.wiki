@@ -43,10 +43,9 @@ Prinsessat
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 20.1.2016 | 27.4.2016 |  | P3 |
-| Sidosryhmä tapaaminen |  | |  | P4 |
-| Esi-katselmointi | 30.3.2016 | |  | P1 |
-| Vaatimusmäärittely luovutetaan |  | 27.3.2016 |  | P1 |
+| Profiiliasiakastapaamiset | 20.1.2016 | 27.4.2016 |  
+| Esi-katselmointi | 30.3.2016 | |  
+| Vaatimusmäärittely luovutetaan |  | 27.3.2016 |  
 
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 

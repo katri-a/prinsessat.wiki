@@ -30,7 +30,7 @@ Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kamer
 
 ### Lyhyt tuote/palvelukuvaus
 
-PetCapsulen tarkoitus on auttaa ihmisiä lemmikkiensä kanssa. Ihmiset voivat PetCapsulen avulla seurata lemmikkiään silloin kun he eivät ole kotona. PetCapsule luo turvaa omistajalle ja tuo lemmikin osaksi koko päivää.
+PetCapsulen tarkoitus on auttaa ihmisiä lemmikkiensä kanssa. Ihmiset voivat PetCapsulen avulla seurata lemmikkiään silloin, kun he eivät ole kotona. PetCapsule luo turvaa omistajalle ja tuo lemmikin osaksi koko päivää. PetCapsule häkkiin voi ostaa lisälaitteita, kuten makupala-automaatin.
 
 ### Tilaaja
 

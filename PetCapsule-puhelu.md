@@ -1,3 +1,0 @@
-PetCapsulen käyttäjä on töissä ja haluaa nähdä mitä kissalle kuuluu. Hän avaa puhelimen sovelluksen ja valitsee soiton. Puhelinsovellus avaa yhteyden kotona olevaan PetCapsule kameraan ja mikrofoniin ja hän näkee ja kuulee puhelimen kautta mitä kissalle kuuluu.
-
-Käyttäjä voi myös mennä PetCapsulen verkkosivuille, jossa hän kirjautuu omilla tunnuksillaan ja voi tätä kautta valita soiton kotiin ja näkee kissansa.

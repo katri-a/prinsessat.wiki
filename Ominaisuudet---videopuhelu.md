@@ -27,8 +27,7 @@ PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avul
 
 ### Käyttöliittymänäkymä/mock
 
-[Testi](https://github.com/katri-a/prinsessat/wiki/Testaus-Videopuhelu)
- Kuvat/call1.PNG 
+![Sovellusnäkymä](https://raw.githubusercontent.com/katri-a/Kuvat/master/call1.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 

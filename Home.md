@@ -180,7 +180,7 @@ Tunnistetaan palveluun liittyviä riskejä..
 |YVA0005| Palvelun täytyy toimia tabletissa | toteutus |
 |YVA0006| Palvelun tulee toimia älytelevisiossa | toteutus |
 |YVA0007| Sovellus toimii nettiyhteydellä | toteutus |
-|YVA0008| 
+|YVA0008| Häkki on kestävää materiaalia | toteutus |
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 

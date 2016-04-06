@@ -19,7 +19,7 @@ Sovellus, jonka voi ladata puhelimeen tai tietokoneelle. Sovelluksen avulla käy
 
 ### Testauksessa huomioitavaa:
 
-*Testauksessa huomioitavaa:
+* Testauksessa huomioitavaa:
     - Kaikki toimii kuten pitää
     - Ei ole bugeja
     - Kaikki on helposti löydettävissä

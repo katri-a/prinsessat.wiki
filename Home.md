@@ -177,15 +177,21 @@ Tunnistetaan palveluun liittyviä riskejä..
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |
 |YVA0003| Palvelun täytyy toimia Windows XP:ssa | toteutus |
 |YVA0004| Palvelun täytyy toimia iPhonessa | toteutus |
+|YVA0005| Palvelun täytyy toimia tabletissa | toteutus |
+|YVA0006| Palvelun tulee toimia älytelevisiossa | toteutus |
+|YVA0007| Sovellus toimii nettiyhteydellä | toteutus |
+|YVA0008| 
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Ominaisuus |
 |:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Häkin tulee sulkeutua asiakkaan niin halutessa | Toiminnallinen | [Sulkeutuva häkki](Ominaisuudet - Sulkeutuva häkki) |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnallinen | |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnallinen | |
-
+|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnallinen | 
+|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnallinen | 
+|VAT0004| Sovelluksen kielen voi vaihtaa | Toiminnallinen |
+|VAT0005| Sovelluksen kellokutsuäänen voi vaihtaa | Toiminnallinen |
+ 
 
 
 

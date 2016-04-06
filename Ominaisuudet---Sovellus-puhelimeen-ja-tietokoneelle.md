@@ -6,6 +6,7 @@
 
 Sovellus, jonka voi ladata puhelimeen tai tietokoneelle. Sovelluksen avulla käyttäjä voi olla yhteydessä lemmikiinsä, koska haluaa ja ohjailla häkin ominaisuuksia, kuten makupala-automaattia tai kameraa. 
 
+[Sovellushallinta](https://github.com/katri-a/prinsessat/wiki/Sovellushallinta)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 

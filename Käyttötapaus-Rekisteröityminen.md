@@ -51,7 +51,7 @@ Rekisteröityminen tapahtuu joka kerta kun uusi PetCapsule myydään.
 ### Muuta	
 
 Rekisteröityneen käyttäjän tiedot säilytetään PetCapsulen omalla palvelimella. 
-[Sovellus puhelimeen ja tietokoneelle](Ominaisuudet -Sovellus puhelimeen ja tietokoneelle)
+
 
 
 [Takaisin](home)

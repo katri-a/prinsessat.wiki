@@ -101,7 +101,6 @@ Prinsessat
  * [Mute-toiminto](Ominaisuudet - Mute-toiminto)
  * [Makupala-automaatti](Ominaisuudet - Makupala-automaatti)
  * [Kellokutsu](Ominaisuudet - Kellokutsu)
- * [Sovellus puhelimeen ja tietokoneelle](Ominaisuudet -Sovellus puhelimeen ja tietokoneelle)
  * [Asiakaspalvelu](Ominaisuudet - Asiakaspalvelu)
  * [Häkki, kokoontaitettava](Ominaisuudet - Häkki, kokoontaitettava)
  * [Juoma/ruokakuppi](Ominaisuudet - Juoma ruokakuppi)
@@ -114,7 +113,6 @@ Prinsessat
 ### Käyttötapaus 1
    * [Asennus] (Asennus)
   ![asennus](https://www.lucidchart.com/publicSegments/view/a475f4a9-7c19-4d1b-9b2c-0e3440ff1dbe/image.png)
-
 
 ### Käyttötapaus 2
 
@@ -129,9 +127,6 @@ Prinsessat
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
    * [Sovellushallinta](Sovellushallinta)
 
-### Käyttötapaus 5
-
-   * [PetCapsule puhelu] (PetCapsule puhelu)
 
 ## Testitapaukset
 

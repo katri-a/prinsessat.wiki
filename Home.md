@@ -14,8 +14,14 @@ PetCapsule Oy
 
 ## Sisältö
 
-Sisällysluettelo kirjataan kun dokumentissa on sisältöä?
-
+* Johdatus
+* Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
+* Palvelun osa-aluejako (Service Domain areas)
+* Tärkeimmät piirteet/ominaisuudet (Features)
+* Käyttötapaukset
+* Riskit (Risks)
+* Yleiset vaatimukset (Functional Requirements)
+* Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 
 ## Johdatus
 

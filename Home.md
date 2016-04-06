@@ -26,7 +26,7 @@ PetCapsule Oy
 ## Johdatus
 
 ### Mikä on pet capsule?
-Pet capsulen avulla voit nähdä lemmikkisi pet capsule häkkiin asennetun kameran avulla. Häkkiin voidaan ottaa yhteyttä puhelimeen,tablettiin, tietokoneeseen tai telkkariin ladattavan sovelluksen avulla.   
+PetCapsulen avulla voit nähdä lemmikkisi PetCapsule häkkiin asennetun kameran avulla. Häkkiin voidaan ottaa yhteyttä puhelimeen,tablettiin, tietokoneeseen tai telkkariin ladattavan sovelluksen avulla. Jotta käyttäjä voi käyttää sovellusta, on luotava tunnukset.   
 
 ### Lyhyt tuote/palvelukuvaus
 

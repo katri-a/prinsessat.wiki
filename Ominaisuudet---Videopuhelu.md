@@ -9,13 +9,13 @@ PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avul
 
 ### Käyttötapaukset (Use Cases)
 
-* Käyttäjänä haluan nähdä videopuhelun asetukset, aika,valintanäppäimet, koko puhelun ajan.
-* Käyttäjänä haluan että kukaan muu ei voi seurata videopuheluani
+* [Videopuhelu](https://github.com/katri-a/prinsessat/wiki/PetCapsule%20puhelu)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* [Videopuhelu](https://github.com/katri-a/prinsessat/wiki/PetCapsule%20puhelu)
+* [Asiakasprofiili1](https://github.com/katri-a/prinsessat/wiki/asiakas1):n näkökulmasta. 
+Jarmolla on kolme Seroki-kissaa, joiden päivää Jarmo haluaa seurata ollessaan töissä. Hän avaa sovelluksen puhelimellaan ja valitsee sieltä videopuhelutoiminnon. Häkissä oleva kamera menee päälle ja Jarmo näkee miten kissoilla menee. Myös Jarmon oma kuva näkyy häkissä olevasta näytöstä jos hän niin haluaa. 
 
 ### Käyttöliittymänäkymä/mock
 
@@ -23,11 +23,12 @@ PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avul
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjällä täytyy olla asennettuna PetCapsule sovellus ja käyttäjätunnukset.
-
+* Käyttäjänä haluan että kukaan muu ei voi seurata videopuheluani
+* Käyttäjänä haluan nähdä videopuhelun asetukset, aika, valintanäppäimet, koko puhelun ajan.
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Sovelluksen tulee toimia eri laitteilla.
+* Tietoturva tulee olla kunnossa, ulkopuoliset ei voi nähdä kuvaa.
 
 
 ### Testaus:

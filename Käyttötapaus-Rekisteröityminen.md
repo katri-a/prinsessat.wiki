@@ -1,13 +1,15 @@
 ## REKISTERÖITYMINEN
 
-Yleiskuvaus	
+Yleiskuvaus
+
 Käyttäjä lataa PetCapsule sovelluksen ja luo käyttäjätunnuksen ja salasanan. 
 
 ## Kuva
 
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/053d64b8-e6ae-46a7-946e-b4052c53332b/image.png)
 
-###Laatija	Katri
+###Laatija	
+Katri
 
   * Päiväys / Versio	6.4.2016 / 0.1
   * Prosessi	Asiakastietojen käsittelyprosessi.
@@ -42,7 +44,7 @@ Asiakkaalle ei tule varmistus sähköpostia. Hänen on syytä tutkia roskapostin
 
 Asiakkaan rekisteröidyttyä, hän voi käyttää sovelluksen ominaisuuksia, kuten soittaa videopuhelun tai sulkea häkin napin painalluksella. 
 
-### Käyttötiheys	Kuvataan
+### Käyttötiheys
 
 Rekisteröityminen tapahtuu joka kerta kun uusi PetCapsule myydään.
 

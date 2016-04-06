@@ -1,11 +1,3 @@
-
-  * Ominaisuuteen liittyvät vaatimukset:
-    - Puhelin/tietokone, netti, kamera  
-  * Testauksessa huomioitavaa:
-    - Kuvalaatu
-  * [Testi](https://github.com/katri-a/prinsessat/wiki/Testaus-Videopuhelu)
-
-
 # Ominaisuus Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: Katri
@@ -23,7 +15,7 @@ PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avul
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* 
+* [Videopuhelu](https://github.com/katri-a/prinsessat/wiki/PetCapsule%20puhelu)
 
 ### Käyttöliittymänäkymä/mock
 
@@ -31,23 +23,16 @@ PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avul
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjällä täytyy olla asennettuna PetCapsule sovellus ja käyttäjätunnukset.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Sovelluksen tulee toimia eri laitteilla.
 
 
-### Testauksessa huomioitavaa:
+### Testaus:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* [Testi - Videopuhelu](https://github.com/katri-a/prinsessat/wiki/Testaus-Videopuhelu)
 
 
 ### Status/Aikataulu/Roadmap
@@ -55,9 +40,6 @@ PetCapsule käyttäjä voi puhelimessa tai tietokoneessa olevan sovelluksen avul
 | Status | |
 |:----:|:----:|
 | Hyväksytty/ Hylätty | - |
-
-
-
 
 
 

@@ -1,6 +1,5 @@
 ## REKISTERÖITYMINEN
 
-### Yleiskuvaus
 
 Käyttäjä lataa PetCapsule sovelluksen ja luo käyttäjätunnuksen ja salasanan. 
 

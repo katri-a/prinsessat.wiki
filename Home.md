@@ -70,7 +70,7 @@ Prinsessat
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/f7cf3f39-19cc-4026-b396-53434e97afbd/image.png)
+
 
 
 ## Palvelun osa-aluejako (Service Domain areas)

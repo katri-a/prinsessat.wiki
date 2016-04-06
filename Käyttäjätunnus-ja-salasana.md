@@ -1,3 +1,0 @@
-### Käyttäjätunnus ja salasana
-
-Pet Capsule yhdistetään nettiin, jonka jälkeen luodaan omat tunnukset, jotta voidaan kirjautua laatikkoon, laatikossa olevan näytön avulla. Käyttäjätunnus, laatikon rekisterinumero ja salasana. Kun laatikon haluaa viedä pet capsule hoitolaan, kytketään laatikkoon hoitomoodi,jossa erillinen käyttäjätunnus hoitolalla. Laatikon ollessa kotona, ovi on auki, jotta lemmikki pääsee liikkumaan vapaasti. Kamera on laatikossa, joten lemmikille on opetettava kutsu, jolla sen saa laatikkoon.

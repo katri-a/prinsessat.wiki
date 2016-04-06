@@ -84,6 +84,7 @@ Prinsessat
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili 1](https://github.com/katri-a/prinsessat/wiki/asiakas1)
 
 ![blueprint](https://www.lucidchart.com/publicSegments/view/4ceaa385-697b-4318-ac72-375e782ce11a/image.png)
+
 ### Asiakaspolku tuotten uudelleenasennus 
 
 ![blueprint](https://www.lucidchart.com/publicSegments/view/a2f05440-1813-4f56-b4b4-138f91a6d743/image.png)

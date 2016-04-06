@@ -27,15 +27,16 @@ Katri
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Asiakas avaa PetCapsule sovelluksen.
-  * 2	Hän avaa linkin "Rekisteröidy" tms. ja syöttää kysytyt tiedot, mm henkilötiedot ja häkin mukana tulleen koodin.
-  * 3	Asiakkaalle lähetetään sähköpostiin varmenne rekisteröitymisestä.
-  * 4	Sovellusta voi käyttää ilman nettiyhteyttä, mutta useat toiminnot vaatii nettiyhteyden, kuten videopuhelu.
+  * 1.	Asiakas avaa PetCapsule sovelluksen.
+  * 2.	Hän avaa linkin "Rekisteröidy" tms. ja syöttää kysytyt tiedot, mm henkilötiedot ja häkin mukana tulleen koodin.
+  * 3.	Asiakkaalle lähetetään sähköpostiin varmenne rekisteröitymisestä.
+  * 4.	Sovellusta voi käyttää ilman nettiyhteyttä, mutta useat toiminnot vaatii nettiyhteyden, kuten videopuhelu.
 
 
 ### Poikkeukset
  
-   * P1	
+   * P1
+
 Asiakkaalle ei tule varmistus sähköpostia. Hänen on syytä tutkia roskapostinsa.
 
 	

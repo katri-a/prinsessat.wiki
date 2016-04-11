@@ -4,7 +4,11 @@
 
 ### Kuvaus
 
-Omistajan niin halutessa automaatti, joka on häkkiin integroitu antaa makupalan eläimelle. Tämä toimii sovelluksen kautta.
+Omistajan niin halutessa automaatti, joka on häkkiin integroitu, antaa makupalan eläimelle. Tämä toimii sovelluksen kautta.
+
+### Alustava käyttäjätarina
+
+Pertti haluaa palkita hauvansa hyvästä käytöksestä Pertin ollessa hiihtoretkellä Saariselällä. Näin ollen Pertti käyttää Pet Capsule- häkissä olevaa makupala-automaattia. Hän painaa puhelinsovelluksen makuapala-painiketta ja häkkiin tipahtaa maukas herkku hauvalle. Pertti tykkää käyttää myös automaattia houkutellakseen hauvan paikalle häkkiin, että hän voi soittaa ja kysellä kuulumisia.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
@@ -22,6 +26,12 @@ Omistajan niin halutessa automaatti, joka on häkkiin integroitu antaa makupalan
 * Onko järkevän kokoinen
 * Onko järkevästi sijoiteltu
 * Onko softassa bugeja
+
+### Status/Aikataulu/Roadmap
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty | - |
 
 
 [Takaisin](home)

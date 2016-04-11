@@ -25,10 +25,15 @@ Jarmolla on kolme Seroki-kissaa, joiden päivää Jarmo haluaa seurata ollessaan
 
 * Käyttäjänä haluan että kukaan muu ei voi seurata videopuheluani
 * Käyttäjänä haluan nähdä videopuhelun asetukset, aika, valintanäppäimet, koko puhelun ajan.
+
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Sovelluksen tulee toimia eri laitteilla.
 * Tietoturva tulee olla kunnossa, ulkopuoliset ei voi nähdä kuvaa.
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Videopuhelun voi soittaa vain käyttämällä sovellusta sisäänkirjautuneena.
 
 
 ### Testaus:

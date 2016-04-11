@@ -93,19 +93,14 @@ Prinsessat
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
  * [Videopuhelu](Ominaisuudet - videopuhelu)
- * [Wifi](Ominaisuudet - Wifi)
  * [Sulkeutuva häkki](Ominaisuudet - Sulkeutuva häkki)
  * [Näyttö](Ominaisuudet - Näyttö)
  * [Kamera](Ominaisuudet - kamera)
  * [Mikrofoni](Ominaisuudet - Mikrofoni)
  * [Kauitin](Ominaisuudet - Kaiutin)
- * [Mute-toiminto](Ominaisuudet - Mute-toiminto)
  * [Makupala-automaatti](Ominaisuudet - Makupala-automaatti)
  * [Kellokutsu](Ominaisuudet - Kellokutsu)
  * [Asiakaspalvelu](Ominaisuudet - Asiakaspalvelu)
- * [Häkki, kokoontaitettava](Ominaisuudet - Häkki, kokoontaitettava)
- * [Juoma/ruokakuppi](Ominaisuudet - Juoma ruokakuppi)
-
 
 ## Käyttötapaukset
 

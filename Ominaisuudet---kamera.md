@@ -32,6 +32,12 @@ Ihminen haluaa katsoa miten lemmikillä menee. Hän kirjautuu palveluun ja avaa 
    * Mihin sijoitetaan häkissä jotta näkyy mahdollisimman laaja alue
    * [Testi](https://github.com/katri-a/prinsessat/wiki/Testaus-Kamera)
 
+### Status/Aikataulu/Roadmap
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty | - |
+
 
 
 [Takasin](home)

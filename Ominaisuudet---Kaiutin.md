@@ -16,7 +16,7 @@ Häkissä on kaiutin, josta lemmikki kuulee soittajan äänen.
 ### Alustavat käyttäjätarinat (User Storys)
 
 * [Asiakasprofiili1](https://github.com/katri-a/prinsessat/wiki/asiakas1):n näkökulmasta. 
-Jarmolla on kolme Seroki-kissaa, joiden päivää Jarmo haluaa seurata ollessaan töissä. Hän avaa sovelluksen puhelimellaan ja valitsee sieltä videopuhelutoiminnon. Häkissä oleva kamera menee päälle ja Jarmo näkee miten kissoilla menee. Myös Jarmon oma kuva näkyy häkissä olevasta näytöstä jos hän niin haluaa. 
+Jarmolla on kolme Seroki-kissaa, joiden päivää Jarmo haluaa seurata ollessaan töissä. Hän avaa sovelluksen puhelimellaan ja valitsee sieltä videopuhelutoiminnon. Häkissä oleva kamera menee päälle ja Jarmo näkee miten kissoilla menee. Myös Jarmon oma kuva näkyy häkissä olevasta näytöstä jos hän niin haluaa.
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset

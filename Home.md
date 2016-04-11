@@ -87,7 +87,7 @@ Prinsessat
 
 ### Asiakaspolku tuotten uudelleenasennus 
 
-![uudelleenasennus](https://www.lucidchart.com/publicSegments/view/a2f05440-1813-4f56-b4b4-138f91a6d743/image.png)
+![u](https://www.lucidchart.com/publicSegments/view/a2f05440-1813-4f56-b4b4-138f91a6d743/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)

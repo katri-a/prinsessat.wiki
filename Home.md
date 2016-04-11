@@ -108,7 +108,7 @@ Prinsessat
 
 ### Käyttötapaus 1
    * [Asennus] (Käyttötapaus Häkin asennus)
-  ![asennus](https://www.lucidchart.com/publicSegments/view/a475f4a9-7c19-4d1b-9b2c-0e3440ff1dbe/image.png)
+  ![a](https://www.lucidchart.com/publicSegments/view/8674cdd3-f66f-4c12-89e5-1a8dae52c628/image.png)
 
 ### Käyttötapaus 2
 

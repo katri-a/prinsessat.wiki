@@ -7,8 +7,9 @@ Käyttäjä haluaa asentaa petcapsulen uudelleen korjauksen tai tuotteen vaihdon
 
 
 
-###Laatija	Ella Viitasuo
+###Laatija	
 
+  * Ella
   * Päiväys / Versio	11.4.2016/2.0
   * Prosessi kirjautumisprosessi
 	

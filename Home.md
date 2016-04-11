@@ -113,7 +113,7 @@ Prinsessat
 ### Käyttötapaus 2
 
    * [Rekisteröityminen](Käyttötapaus Rekisteröityminen)
-![asennus](https://www.lucidchart.com/publicSegments/view/8674cdd3-f66f-4c12-89e5-1a8dae52c628/image.png)
+
 
 ### Käyttötapaus 3
 

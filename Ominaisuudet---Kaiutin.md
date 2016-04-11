@@ -18,10 +18,6 @@ Häkissä on kaiutin, josta lemmikki kuulee soittajan äänen.
 * [Asiakasprofiili1](https://github.com/katri-a/prinsessat/wiki/asiakas1):n näkökulmasta. 
 Jarmolla on kolme Seroki-kissaa, joiden päivää Jarmo haluaa seurata ollessaan töissä. Hän avaa sovelluksen puhelimellaan ja valitsee sieltä videopuhelutoiminnon. Häkissä oleva kamera menee päälle ja Jarmo näkee miten kissoilla menee. Myös Jarmon oma kuva näkyy häkissä olevasta näytöstä jos hän niin haluaa. 
 
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 

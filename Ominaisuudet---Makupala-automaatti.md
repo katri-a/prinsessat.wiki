@@ -1,6 +1,7 @@
 # Ominaisuus Makupala-automaatti
 
-* Ominaisuuden vastuuhenkilö: Juuso Tajakka
+* Ominaisuuden vastuuhenkilö: Juuso Tajakka'
+* Status (Ehdotus/**Hyväksytty**/Hylätty)
 
 ### Kuvaus
 

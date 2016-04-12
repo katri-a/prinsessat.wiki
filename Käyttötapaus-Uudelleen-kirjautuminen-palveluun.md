@@ -3,7 +3,7 @@
 Käyttäjä haluaa asentaa petcapsulen uudelleen korjauksen tai tuotteen vaihdon jälkeen.
 
 ## Kuva
-![e](https://www.lucidchart.com/publicSegments/view/c46e5798-bb0d-41e3-9ade-ea7f8209f4f9/image.png)
+![kuva](https://www.lucidchart.com/publicSegments/view/a0bce0e7-b7ad-47ae-936d-e3048985eb4c/image.png)
 
 
 ###Laatija	

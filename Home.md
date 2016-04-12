@@ -117,7 +117,7 @@ Prinsessat
 ### Käyttötapaus 3
 
    * [Uudelleen kirjautuminen palveluun](Käyttötapaus Uudelleen kirjautuminen palveluun)
-![käyttötapaus2](https://www.lucidchart.com/publicSegments/view/c46e5798-bb0d-41e3-9ade-ea7f8209f4f9/image.png)
+![kuva](https://www.lucidchart.com/publicSegments/view/a0bce0e7-b7ad-47ae-936d-e3048985eb4c/image.png)
 
 ### Käyttötapaus 4
 ![käyttötapaus 1](https://www.lucidchart.com/publicSegments/view/ab3f0195-2682-4897-939c-b4446ca03d4b/image.png) 
